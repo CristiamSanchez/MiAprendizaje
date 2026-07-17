@@ -1,0 +1,37 @@
+# Compilación
+**/bin/
+**/obj/
+
+# Visual Studio y VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs
+Logs/
+**/Logs/
+*.log
+
+# Pruebas
+TestResults/
+coverage/
+*.trx
+
+# Secretos
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Configuración local
+appsettings.Local.json
+appsettings.Development.local.json
+
+# Datos locales Docker
+docker-data/
+sql-data/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

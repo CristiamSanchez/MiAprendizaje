@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MiAprendizaje.API/MiAprendizaje.API.csproj" />
+    <Project Path="src/MiAprendizaje.Application/MiAprendizaje.Application.csproj" />
+    <Project Path="src/MiAprendizaje.Domain/MiAprendizaje.Domain.csproj" />
+    <Project Path="src/MiAprendizaje.Infrastructure/MiAprendizaje.Infrastructure.csproj" />
+    <Project Path="src/MiAprendizaje.Shared/MiAprendizaje.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MiAprendizaje.API.Tests/MiAprendizaje.API.Tests.csproj" />
+    <Project Path="tests/MiAprendizaje.Application.Tests/MiAprendizaje.Application.Tests.csproj" />
+    <Project Path="tests/MiAprendizaje.Domain.Tests/MiAprendizaje.Domain.Tests.csproj" />
+    <Project Path="tests/MiAprendizaje.Infrastructure.Tests/MiAprendizaje.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
